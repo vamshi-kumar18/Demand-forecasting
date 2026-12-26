@@ -1,0 +1,30 @@
+# Core data & numerics (pinned for Python 3.11 compatibility)
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.14.0
+joblib==1.4.2
+python-dotenv==1.0.1
+
+# Feature engineering & holidays
+holidays==0.54
+
+# Machine learning & time-series forecasting
+scikit-learn==1.5.1
+lightgbm==4.5.0
+statsmodels==0.14.2
+prophet==1.1.5
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+plotly==5.23.0
+
+# Orchestration & App
+prefect==2.20.4
+streamlit==1.37.1
+
+# Testing & Notebooks
+pytest==8.3.2
+jupyter==1.0.0
+ipykernel==6.29.5
+reportlab==4.4.3

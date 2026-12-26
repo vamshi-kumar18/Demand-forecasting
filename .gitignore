@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Data and model artifacts (keep sample data tracked)
+data/*
+!data/sample/
+!data/sample/sample_train.csv
+models/
+
+# Testing and notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+htmlcov/
+.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.ui-packages/
